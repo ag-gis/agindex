@@ -24,10 +24,14 @@ not a notebook. `agindex` is a small, focused CLI for that workflow:
 
 ## Install
 
+`agindex` is not yet published to PyPI — install it directly from GitHub:
+
 ```bash
-pip install agindex            # core CLI
-pip install "agindex[viz]"     # adds matplotlib for --png previews
+pip install "git+https://github.com/ag-gis/agindex.git"                    # core CLI
+pip install "agindex[viz] @ git+https://github.com/ag-gis/agindex.git"     # adds matplotlib for --png previews
 ```
+
+Or clone and install from source (see [Quick start](#quick-start) below).
 
 Requires Python 3.10+, `numpy`, `rasterio`, `click`.
 
